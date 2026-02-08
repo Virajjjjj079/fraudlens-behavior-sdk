@@ -1,0 +1,27 @@
+{
+  "name": "risk-sdk",
+  "version": "1.0.0",
+  "description": "Browser-based risk & fraud detection SDK",
+  "author": "Viraj Narayan Ghadigaonkar",
+  "license": "ISC",
+  "type": "module",
+  "main": "dist/risk-sdk.umd.js",
+  "module": "dist/risk-sdk.es.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "risk",
+    "fraud-detection",
+    "browser-sdk",
+    "security",
+    "behavioral-biometrics"
+  ],
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

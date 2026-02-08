@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Secure Banking Portal</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f4f6f9;
+    }
+
+    .navbar {
+      background-color: #0b3c5d;
+      color: #fff;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar h1 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .navbar span {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #0b3c5d;
+    }
+
+    .card p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .account-summary {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      padding: 16px;
+      background: #eef4f8;
+      border-radius: 6px;
+    }
+
+    .account-box h3 {
+      margin: 0;
+      font-size: 14px;
+      color: #777;
+    }
+
+    .account-box strong {
+      font-size: 18px;
+      color: #0b3c5d;
+    }
+
+    /* Search bar */
+    .search-box {
+      margin-top: 24px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    /* Transactions */
+    .transactions {
+      margin-top: 30px;
+      max-height: 220px;
+      overflow-y: auto;
+      border-top: 1px solid #eee;
+      padding-top: 16px;
+    }
+
+    .transaction {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #f1f1f1;
+      font-size: 14px;
+    }
+
+    .transaction span {
+      color: #555;
+    }
+
+    .transaction strong {
+      color: #0b3c5d;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <h1>MyBank Secure Portal</h1>
+    <span>Welcome, Goon</span>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <h2>Account Overview</h2>
+
+      <p>
+        This is a secure banking session. Your activity is continuously protected
+        to prevent unauthorized access and suspicious behavior.
+      </p>
+
+      <div class="account-summary">
+        <div class="account-box">
+          <h3>Account Balance</h3>
+          <strong>₹ 2,45,000</strong>
+        </div>
+        <div class="account-box">
+          <h3>Account Type</h3>
+          <strong>Savings</strong>
+        </div>
+        <div class="account-box">
+          <h3>Status</h3>
+          <strong>Active</strong>
+        </div>
+      </div>
+
+      <!-- Natural typing -->
+      <div class="search-box">
+  <p id="typingSentence" style="margin-bottom: 8px; color:#444; font-weight:500;"></p>
+
+  <input
+    type="text"
+    id="typingInput"
+    placeholder="Type the sentence shown above"
+    autocomplete="off"
+  />
+</div>
+
+<script>
+  const sentences = [
+    "I am confirming this secure transaction.",
+    "I am continuing my secure session.",
+    "I am verifying my account activity.",
+    "I am authorizing this request."
+  ];
+
+  // Pick one sentence randomly
+  const sentence =
+    sentences[Math.floor(Math.random() * sentences.length)];
+
+  document.getElementById("typingSentence").innerText = sentence;
+</script>
+
+
+      <!-- Natural scrolling -->
+      <div class="transactions">
+        <div class="transaction">
+          <span>Amazon India</span>
+          <strong>- ₹1,299</strong>
+        </div>
+        <div class="transaction">
+          <span>Swiggy</span>
+          <strong>- ₹482</strong>
+        </div>
+        <div class="transaction">
+          <span>Salary Credit</span>
+          <strong>+ ₹65,000</strong>
+        </div>
+        <div class="transaction">
+          <span>Electricity Bill</span>
+          <strong>- ₹2,140</strong>
+        </div>
+        <div class="transaction">
+          <span>Netflix</span>
+          <strong>- ₹499</strong>
+        </div>
+        <div class="transaction">
+          <span>Uber</span>
+          <strong>- ₹312</strong>
+        </div>
+        <div class="transaction">
+          <span>Mobile Recharge</span>
+          <strong>- ₹599</strong>
+        </div>
+        
+  <div class="transaction"><span>Amazon India</span><strong>- ₹1,299</strong></div>
+  <div class="transaction"><span>Swiggy</span><strong>- ₹482</strong></div>
+  <div class="transaction"><span>Salary Credit</span><strong>+ ₹65,000</strong></div>
+  <div class="transaction"><span>Electricity Bill</span><strong>- ₹2,140</strong></div>
+  <div class="transaction"><span>Netflix</span><strong>- ₹499</strong></div>
+  <div class="transaction"><span>Uber</span><strong>- ₹312</strong></div>
+  <div class="transaction"><span>Mobile Recharge</span><strong>- ₹599</strong></div>
+  <div class="transaction"><span>Flipkart</span><strong>- ₹3,249</strong></div>
+  <div class="transaction"><span>Zomato</span><strong>- ₹368</strong></div>
+  <div class="transaction"><span>Google Drive</span><strong>- ₹130</strong></div>
+  <div class="transaction"><span>UPI Transfer to Rahul</span><strong>- ₹1,500</strong></div>
+  <div class="transaction"><span>Petrol Pump</span><strong>- ₹2,000</strong></div>
+  <div class="transaction"><span>BookMyShow</span><strong>- ₹750</strong></div>
+  <div class="transaction"><span>ATM Withdrawal</span><strong>- ₹5,000</strong></div>
+  <div class="transaction"><span>Credit Card Bill</span><strong>- ₹18,200</strong></div>
+  <div class="transaction"><span>Spotify</span><strong>- ₹119</strong></div>
+  <div class="transaction"><span>IRCTC</span><strong>- ₹1,845</strong></div>
+  <div class="transaction"><span>Apple Services</span><strong>- ₹99</strong></div>
+  <div class="transaction"><span>Gym Membership</span><strong>- ₹1,200</strong></div>
+  <div class="transaction"><span>BigBasket</span><strong>- ₹2,430</strong></div>
+  <div class="transaction"><span>UPI Transfer from Mom</span><strong>+ ₹2,000</strong></div>
+  <div class="transaction"><span>Domino’s</span><strong>- ₹689</strong></div>
+  <div class="transaction"><span>Municipal Tax</span><strong>- ₹3,750</strong></div>
+  <div class="transaction"><span>PhonePe Cashback</span><strong>+ ₹50</strong></div>
+  <div class="transaction"><span>Ola</span><strong>- ₹275</strong></div>
+  <div class="transaction"><span>Amazon Prime</span><strong>- ₹1,499</strong></div>
+  <div class="transaction"><span>Water Bill</span><strong>- ₹640</strong></div>
+  <div class="transaction"><span>Netflix</span><strong>- ₹499</strong></div>
+  <div class="transaction"><span>Local Grocery</span><strong>- ₹1,180</strong></div>
+  <div class="transaction"><span>UPI Transfer to Amit</span><strong>- ₹800</strong></div>
+  <div class="transaction"><span>Fuel Station</span><strong>- ₹2,300</strong></div>
+  <div class="transaction"><span>LIC Premium</span><strong>- ₹4,500</strong></div>
+  <div class="transaction"><span>Courier Service</span><strong>- ₹420</strong></div>
+  <div class="transaction"><span>Online Course</span><strong>- ₹999</strong></div>
+  <div class="transaction"><span>Salary Bonus</span><strong>+ ₹10,000</strong></div>
+  <div class="transaction"><span>Food Court</span><strong>- ₹560</strong></div>
+  <div class="transaction"><span>Cloud Storage</span><strong>- ₹260</strong></div>
+  <div class="transaction"><span>UPI Transfer to Sister</span><strong>- ₹1,200</strong></div>
+  <div class="transaction"><span>Internet Bill</span><strong>- ₹999</strong></div>
+  <div class="transaction"><span>Pharmacy</span><strong>- ₹430</strong></div>
+  <div class="transaction"><span>Amazon Refund</span><strong>+ ₹799</strong></div>
+  <div class="transaction"><span>Movie Snacks</span><strong>- ₹350</strong></div>
+  <div class="transaction"><span>Railway Pass</span><strong>- ₹1,150</strong></div>
+  <div class="transaction"><span>UPI Transfer from Office</span><strong>+ ₹3,200</strong></div>
+  <div class="transaction"><span>Home Maintenance</span><strong>- ₹2,800</strong></div>
+  <div class="transaction"><span>Donation</span><strong>- ₹500</strong></div>
+  <div class="transaction"><span>Mutual Fund SIP</span><strong>- ₹5,000</strong></div>
+
+
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 MyBank Ltd. All rights reserved.
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+  <!-- Load your built SDK -->
+  <script src="./dist/risk-sdk.umd.cjs"></script>
+
+  <script>
+    // Safety check
+    if (!window.RiskSDK) {
+      console.error("❌ RiskSDK not loaded");
+    } else {
+      console.log("✅ RiskSDK loaded");
+
+      RiskSDK.init({
+        userId: "39",
+        username: "test2",
+        baseUrl: "http://localhost:8080",
+        apiKey: "test-api-key"
+      });
+
+      console.log("🚀 RiskSDK initialized");
+    }
+  </script>
+
+</body>
+</html>
